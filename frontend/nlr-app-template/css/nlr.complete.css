@@ -377,6 +377,9 @@ h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
 .bg-blue .card-title {
 	color:#fff;
 }
+.card {
+	background-color: #f6f4f1;
+}
 .headerlink-cr::after {
 	font-family: FontAwesome;
 	content: "\00a0\f054";
@@ -2278,7 +2281,7 @@ ul.dropdown-menu {
 }
 .navbar-light .navbar-nav .nav-link {
 	color: #5e6a71;
-	background-color: #ededed;
+	background-color: #ebe7e3;
 	padding: 15px;
 }
 .navbar-light .navbar-nav .active > .nav-link, .navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .nav-link.show, .navbar-light .navbar-nav .show > .nav-link {
@@ -2377,7 +2380,7 @@ header.notopnav {border-bottom: 1px solid #d1d5d8; margin:0 0 1.5em 0;}
 		min-height:92px;
 	}
 	.program-header {
-		background-color: #ededed;
+		background-color: #ebe7e3;
 	}
 }
 @media only screen and (min-width : 1200px) {
@@ -2458,15 +2461,23 @@ header nav.navbar {
 #page-tools {
 	margin: 2em 0;
 }
+footer.gov-site-footer::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, #0079c1 0%, #0079c1 75%, #1e2a4a 75%, #1e2a4a 95%, #c99700 95%, #c99700 100%);
+}
 footer {
-	background-color: #F5F5F5;
+	background-color: #f6f4f1;
 	color: #000;
 	font-size: 14px;
 	font-weight: 400;
 	padding-bottom: 5em;
 }
 footer .footertop {
-	background-color: #D1D5D8;
+	background-color: #ebe7e3;
 	padding: 2em 0;
 }
 footer .global div {margin: 1em 0 0 0; line-height:1.3;}
